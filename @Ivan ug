@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivan UG - Marketing & Media</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #007BFF;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .services, .contact {
+            background: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #007BFF;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+        .contact p {
+            font-size: 1.2em;
+        }
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background: #333;
+            color: white;
+        }
+        a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ivan UG</h1>
+        <p>Marketing, Media, Land Sales & Business Advertising</p>
+    </header>
+
+    <section class="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Marketing through media channels</li>
+            <li>Advertising businesses</li>
+            <li>Buying and selling lands</li>
+            <li>Media campaigns & promotions</li>
+        </ul>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <p>📞 0745546285</p>
+        <p>📞 0767166483</p>
+        <p>Feel free to reach out for business inquiries and media advertising.</p>
+    </section>
+
+    <footer>
+        &copy; 2026 Ivan UG. All rights reserved.
+    </footer>
+</body>
+</html>
